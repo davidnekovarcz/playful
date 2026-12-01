@@ -48,8 +48,8 @@ export interface SEOConfig {
 // Enhanced SEO configurations for each project
 export const SEO_CONFIGS: Record<string, SEOConfig> = {
   playful: {
-    title: "GTA Praha & Free Browser Games | Playful by Smarlify",
-    description: "Play GTA Praha free in your browser — drive, walk, and explore a playable Prague (Early Access). Also on the hub: Marooned, Traffic Run, and Crossy Road. Built with Three.js, TypeScript, and WebGL. No downloads.",
+    title: "Playful by Smarlify - Free Online Games Hub | CrossyRoad, TrafficRun, Marooned & GTA Praha",
+    description: "Playful by Smarlify - Free Online Games Hub | CrossyRoad, TrafficRun, Marooned & GTA Praha",
     keywords: [
       "free online games", "browser games", "web games", "GTA Praha", "GTA Praha Early Access", "Marooned game", "Island Survivor", "Traffic Run game", "Crossy Road game",
       "Three.js games", "WebGL games", "3D browser games", "instant play games", "casual games", "arcade games",
