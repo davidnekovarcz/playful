@@ -48,8 +48,8 @@ export interface SEOConfig {
 // Enhanced SEO configurations for each project
 export const SEO_CONFIGS: Record<string, SEOConfig> = {
   playful: {
-    title: "Playful by Smarlify - Free Online Games Hub | CrossyRoad, TrafficRun, Marooned & GTA Praha",
-    description: "Playful by Smarlify - Free Online Games Hub | CrossyRoad, TrafficRun, Marooned & GTA Praha",
+    title: "Playful by Smarlify - Free Online Games Hub | CrossyRoad, TrafficRun & Marooned",
+    description: "Playful by Smarlify - Free Online Games Hub | CrossyRoad, TrafficRun & Marooned",
     keywords: [
       "free online games", "browser games", "web games", "GTA Praha", "GTA Praha Early Access", "Marooned game", "Island Survivor", "Traffic Run game", "Crossy Road game",
       "Three.js games", "WebGL games", "3D browser games", "instant play games", "casual games", "arcade games",
@@ -66,8 +66,8 @@ export const SEO_CONFIGS: Record<string, SEOConfig> = {
       site: "@smarlify",
       creator: "@smarlify"
     },
-    ogImage: "/game-assets/gta-praha-og.jpg",
-    twitterImage: "/game-assets/gta-praha-og.jpg",
+    ogImage: "/game-assets/crossy-road.png",
+    twitterImage: "/game-assets/crossy-road.png",
     googleVerification: "your-google-verification-code",
     hero: {
       headline: "Playful by Smarlify - Ultimate Gaming Hub",
