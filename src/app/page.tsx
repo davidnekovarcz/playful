@@ -448,15 +448,15 @@ export default function Home() {
               <div className="flex items-center gap-2">
                 <span>Designed by</span>
                 <a 
-                  href="https://lovable.dev?via=david-nekovar&utm_source=playful&utm_medium=referral&utm_campaign=footer"
-            target="_blank"
-            rel="sponsored noopener noreferrer"
+                  href="https://www.macaly.com/r/DQ2B0QMH?utm_source=playful.smarlify.co&utm_medium=external&utm_campaign=dave"
+                  target="_blank"
+                  rel="sponsored noopener noreferrer"
                   className="flex items-center gap-1 text-gray-200 hover:text-pink-500 transition-colors duration-300 group"
-          >
-                  <img src="/lovable-logo.svg" alt="Lovable" className="w-4 h-4 brightness-0 invert group-hover:scale-110 transition-transform duration-300" />
-                  Lovable
-          </a>
-        </div>
+                >
+                  <img src="/macaly-logo.svg" alt="Macaly" className="w-4 h-4 group-hover:scale-110 transition-transform duration-300" />
+                  Macaly
+                </a>
+              </div>
               
               <div className="flex items-center gap-2">
                 <span>Fine-tuned with</span>
